@@ -53,6 +53,7 @@ a{color:inherit}
 .chip.plain{background:transparent;border:1px solid var(--line);color:var(--muted)}
 .push{margin-top:auto}
 .head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.loc{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:-4px}
 .when{font-family:var(--mono);font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
 
 /* intro */
@@ -97,7 +98,7 @@ a{color:inherit}
 .stat b{display:block;font-family:var(--display);font-size:32px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
 .stat span{font-size:13px;color:var(--muted)}
 .bar-meter{height:8px;border-radius:999px;background:var(--bg);overflow:hidden}
-.bar-meter i{display:block;height:100%;width:50%;background:var(--accent);border-radius:inherit}
+.bar-meter i{display:block;height:100%;width:60%;background:var(--accent);border-radius:inherit}
 .mh h2{font-size:clamp(30px,3.4vw,40px);font-weight:800}
 .mh ul{display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:10px 22px}
 @media (max-width:600px){.mh ul{grid-template-columns:minmax(0,1fr)}}
@@ -170,40 +171,38 @@ footer{text-align:center;font-size:13px;color:var(--muted)}
       <img class="photo" id="profile-photo" alt="Photo of Shahzoab Shafi" src="photo.jpeg">
       <div class="photo-overlay">
         <span class="eyebrow">Status</span>
-        <div class="status"><span class="dot"></span>Open to Winter &amp; Summer 2027 internships</div>
+        <div class="status"><span class="dot"></span>Open to Summer &amp; Fall 2027 internships</div>
       </div>
     </section>
 
     <!-- Map -->
-    <section class="t map" data-cat="about" aria-label="Based between Montreal and Ottawa">
-      <svg viewBox="0 0 300 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Map sketch: Ottawa to Montreal">
+    <section class="t map" data-cat="about" aria-label="Based in Montreal">
+      <svg viewBox="0 0 300 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Map sketch of Montreal">
         <rect width="300" height="260" fill="var(--accent-soft)"/>
         <g stroke="var(--line)" stroke-width="1" fill="none" opacity=".9">
           <path d="M0 40 H300 M0 90 H300 M0 140 H300 M0 190 H300 M0 240 H300"/>
           <path d="M40 0 V260 M100 0 V260 M160 0 V260 M220 0 V260 M280 0 V260"/>
         </g>
         <path d="M-10 168 C60 150 110 120 150 128 S240 110 310 72" stroke="var(--tile)" stroke-width="16" fill="none" stroke-linecap="round"/>
-        <path d="M70 140 Q150 70 232 104" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/>
-        <circle cx="70" cy="140" r="7" fill="var(--ink)"/>
-        <circle cx="232" cy="104" r="10" fill="var(--accent)"/>
-        <circle cx="232" cy="104" r="18" fill="none" stroke="var(--accent)" stroke-width="2" opacity=".35"/>
-        <text x="70" y="166" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="var(--ink)">Ottawa</text>
-        <text x="232" y="136" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="var(--ink)">Montréal</text>
+        <circle cx="150" cy="104" r="10" fill="var(--accent)"/>
+        <circle cx="150" cy="104" r="18" fill="none" stroke="var(--accent)" stroke-width="2" opacity=".35"/>
+        <text x="150" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="var(--ink)">Montréal</text>
       </svg>
-      <span class="cap">Montréal ↔ Ottawa</span>
+      <span class="cap">Montréal, QC</span>
     </section>
 
     <!-- MuslimHacks -->
     <section class="t w2 proj mh" data-cat="experience projects">
       <div class="head"><span class="eyebrow">Lead Software Developer</span><span class="when">May–Aug 2026</span></div>
       <h2>MuslimHacks</h2>
+      <span class="loc">Montréal, QC</span>
       <p class="muted">The full platform behind a charity hackathon partnered with Islamic Relief Canada: marketing site, applications, admin review, and day-of check-in.</p>
       <div class="stats">
-        <div class="stat"><b>300</b><span>applications</span></div>
+        <div class="stat"><b>250</b><span>applications</span></div>
         <div class="stat"><b>150</b><span>accepted</span></div>
         <div class="stat"><b>140</b><span>checked in</span></div>
       </div>
-      <div class="bar-meter" aria-label="Acceptance rate 50 percent"><i></i></div>
+      <div class="bar-meter" aria-label="Acceptance rate 60 percent"><i></i></div>
       <ul>
         <li>Bilingual site with a custom React i18n provider (450+ strings) and a 3D hero in React Three Fiber</li>
         <li>Applicant dashboard on Clerk with protected user and admin routes</li>
@@ -218,6 +217,7 @@ footer{text-align:center;font-size:13px;color:var(--muted)}
     <section class="t w2 proj" data-cat="experience projects">
       <div class="head"><span class="eyebrow">Mobile Development Intern · Part-time</span><span class="when">Oct–Dec 2026</span></div>
       <h2>Order On Spot</h2>
+      <span class="loc">Montréal, QC</span>
       <p class="muted">A local delivery marketplace with four user roles, live store maps and real-time order tracking, shipped to web, iOS and Android from one codebase.</p>
       <ul>
         <li>React and Material UI web app on Firebase (Firestore, Auth, Storage, Hosting) with role-based routing for four user roles, Leaflet maps of live stores and real-time order tracking</li>
@@ -232,7 +232,8 @@ footer{text-align:center;font-size:13px;color:var(--muted)}
     <section class="t w2 proj" data-cat="experience">
       <div class="head"><span class="eyebrow">Frontend Software Developer</span><span class="when">Jul 2023 – Aug 2024 · May–Aug 2025</span></div>
       <h2>HashMove</h2>
-      <p class="muted">Two terms on an enterprise logistics platform, the first in Riyadh.</p>
+      <span class="loc">Riyadh, Saudi Arabia</span>
+      <p class="muted">Two terms on an enterprise logistics platform.</p>
       <ul>
         <li>Frontend for an AI assistant that cut routine support queries by about 50%, with hands-free voice input</li>
         <li>Operations centre giving one view of shipments across sea, air, truck, rail and warehouse</li>
@@ -240,6 +241,23 @@ footer{text-align:center;font-size:13px;color:var(--muted)}
         <li>Fixed 50+ QA-reported defects across both terms</li>
       </ul>
       <div class="chips push"><span class="chip">Angular</span><span class="chip">TypeScript</span><span class="chip">RxJS</span><span class="chip">Bootstrap</span><span class="chip">Power BI</span></div>
+    </section>
+
+    <!-- Blue Marble -->
+    <section class="t proj" data-cat="experience">
+      <div class="head"><span class="eyebrow">Wix UI/UX Developer</span></div>
+      <h3>Blue Marble Academy</h3>
+      <span class="loc">Toronto, ON</span>
+      <p class="muted">Automated a business referral program with a Partners CMS and a Velo backend that validates codes and emails the team on each sign-up.</p>
+      <span class="when push">Jan–Mar 2026</span>
+    </section>
+
+    <!-- Ibtikar -->
+    <section class="t" data-cat="experience">
+      <div class="head"><span class="eyebrow">Leadership</span><span class="when">Dec 2025 – present</span></div>
+      <h3 style="font-size:22px;font-weight:700">Ibtikar McGill</h3>
+      <p class="muted">Co-founded the chapter (it began as Muslims in Tech) and serve as VP of Project Development for this student entrepreneurship club.</p>
+      <span class="chip push" style="align-self:flex-start">Co-founder · VP</span>
     </section>
 
     <!-- Stack -->
@@ -285,22 +303,6 @@ footer{text-align:center;font-size:13px;color:var(--muted)}
       <p class="muted">First-person game across four floating platforms, with a projectile system, a pellet-collecting bot opponent and full win/lose states.</p>
       <div class="chips push"><span class="chip">Unity</span><span class="chip">C#</span></div>
       <a class="gh" href="https://github.com/ShahzoabShafi/COMP521_Assignment1" target="_blank" rel="noopener">View on GitHub ↗</a>
-    </section>
-
-    <!-- Blue Marble -->
-    <section class="t proj" data-cat="experience">
-      <div class="head"><span class="eyebrow">Wix UI/UX Developer</span></div>
-      <h3>Blue Marble Academy</h3>
-      <p class="muted">Automated a business referral program with a Partners CMS and a Velo backend that validates codes and emails the team on each sign-up.</p>
-      <span class="when push">Jan–Mar 2026</span>
-    </section>
-
-    <!-- Ibtikar -->
-    <section class="t" data-cat="experience">
-      <span class="eyebrow">Leadership</span>
-      <h3 style="font-size:22px;font-weight:700">Ibtikar McGill</h3>
-      <p class="muted">Co-founded the chapter (it began as Muslims in Tech) and serve as VP of Project Development for this student entrepreneurship club.</p>
-      <span class="chip push" style="align-self:flex-start">Co-founder · VP</span>
     </section>
 
     <!-- Learning path -->
