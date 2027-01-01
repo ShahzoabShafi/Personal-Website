@@ -216,12 +216,13 @@ footer{text-align:center;font-size:13px;color:var(--muted)}
 
     <!-- Order On Spot -->
     <section class="t w2 proj" data-cat="experience projects">
-      <div class="head"><span class="eyebrow">Mobile Development Intern · Part-time</span><span class="when">Oct 2026 – now</span></div>
+      <div class="head"><span class="eyebrow">Mobile Development Intern · Part-time</span><span class="when">Oct–Dec 2026</span></div>
       <h2>Order On Spot</h2>
       <p class="muted">A local delivery marketplace with four user roles, live store maps and real-time order tracking, shipped to web, iOS and Android from one codebase.</p>
       <ul>
-        <li>Stripe checkout wrapped in Firestore transactions, so a failed payment cancels the order and restores stock</li>
-        <li>Capacitor app with native geolocation, push notifications and Twilio voice calls</li>
+        <li>React and Material UI web app on Firebase (Firestore, Auth, Storage, Hosting) with role-based routing for four user roles, Leaflet maps of live stores and real-time order tracking</li>
+        <li>Compensating-transaction pattern inside Firestore transactions, so reserving stock, creating the order and starting Stripe checkout all succeed or roll back together. A failed checkout cancels the order and restores stock automatically, so nothing is lost or oversold</li>
+        <li>Web, iOS and Android apps from one codebase with Capacitor, including native geolocation, push notifications, Twilio voice calls between contractors and customers, App Store screenshots and a Play Store release pipeline</li>
       </ul>
       <div class="platforms"><span>Web</span><span>iOS</span><span>Android</span></div>
       <div class="chips push"><span class="chip">React</span><span class="chip">Material UI</span><span class="chip">Firebase</span><span class="chip">Stripe</span><span class="chip">Capacitor</span><span class="chip">Leaflet</span></div>
